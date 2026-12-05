@@ -1,0 +1,15 @@
+name = "ma-journee-rappels"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[vars]
+# Remplacez par votre adresse e-mail (exigée par Apple et Google pour les notifications)
+VAPID_SUBJECT = "mailto:votre-adresse@exemple.fr"
+
+[[durable_objects.bindings]]
+name = "DEVICES"
+class_name = "Device"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Device"]
