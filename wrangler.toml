@@ -4,7 +4,7 @@ compatibility_date = "2025-09-01"
 
 [vars]
 # Remplacez par votre adresse e-mail (exigée par Apple et Google pour les notifications)
-VAPID_SUBJECT = "mailto:votre-adresse@exemple.fr"
+VAPID_SUBJECT = "mailto:dvlopyou@gmail.com"
 
 [[durable_objects.bindings]]
 name = "DEVICES"
